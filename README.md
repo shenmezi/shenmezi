@@ -2,7 +2,7 @@
 
 **Enterprise Software Architect · AI Engineering Practitioner · Independent Developer**
 
-I have around **20 years of experience in enterprise IT**, with a background in Java development, software architecture, and technology governance. My work has focused on making complex business systems more reliable, secure, maintainable, and cost-effective.
+I have **20 years of experience in enterprise IT** as of December 2026, having started my career in **July 2006**. My background includes Java development, software architecture, and technology governance. My work has focused on making complex business systems more reliable, secure, maintainable, and cost-effective.
 
 I’m now extending that experience into **AI-assisted software engineering, AI agents, and practical AI applications**—with an emphasis on real engineering problems rather than technology hype.
 
